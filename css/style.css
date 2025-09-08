@@ -56,10 +56,15 @@ Table OF Contents
 \*----------------------------*/
 
 body {
-  font-family: 'Montserrat', sans-serif;
+  font-family: "Bungee", sans-serif;
   font-weight: 400;
-  color: #333;
+  font-style: normal;
+  background-color: white
+  
 }
+
+
+
 
 h1, h2, h3, h4, h5, h6 {
   color: #2B2D42;
@@ -68,7 +73,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 a {
-  color: #2B2D42;
+  color: white;
   font-weight: 500;
   -webkit-transition: 0.2s color;
   transition: 0.2s color;
@@ -296,11 +301,28 @@ textarea.input {
   padding-bottom: 30px;
 }
 
+
+.section-categorias {
+  padding-top: 30px;
+  padding-bottom: 30px;
+  display: inline-block;
+  
+}
+
+
 .section-title {
   position: relative;
   margin-bottom: 30px;
   margin-top: 15px;
 }
+
+
+.section-title-categorias {
+  position: relative;
+  margin-bottom: 30px;
+  margin-top: 15px;
+}
+
 
 .section-title .title {
   display: inline-block;
@@ -413,7 +435,7 @@ textarea.input {
 #top-header {
   padding-top: 10px;
   padding-bottom: 10px;
-  background-color: #1E1F29;
+  background-color: #ffffff;
 }
 
 .header-links li {
@@ -427,7 +449,7 @@ textarea.input {
 }
 
 .header-links li a {
-  color: #FFF;
+  color: #1E1F29;
 }
 
 .header-links li a:hover {
@@ -463,10 +485,13 @@ textarea.input {
 
 .header-search {
   padding: 15px 0px;
+  
+
 }
 
 .header-search form {
   position: relative;
+  display: flex; /* arreglado ahora esta en la misma linea */
 }
 
 .header-search form .input-select {
@@ -477,6 +502,7 @@ textarea.input {
 .header-search form .input {
   width: calc(100% - 260px);
   margin-right: -4px;
+  
 }
 
 .header-search form .search-btn {
@@ -624,6 +650,7 @@ textarea.input {
   border-bottom: 2px solid #E4E7ED;
   border-top: 3px solid #D10024;
 }
+
 
 /*----------------------------*\
 	Main nav
@@ -861,6 +888,8 @@ textarea.input {
   transition: 0.2s all;
 }
 
+
+
 .product:hover {
   -webkit-box-shadow: 0px 0px 6px 0px #E4E7ED, 0px 0px 0px 2px #D10024;
   box-shadow: 0px 0px 6px 0px #E4E7ED, 0px 0px 0px 2px #D10024;
@@ -901,7 +930,7 @@ textarea.input {
 .product .product-body {
   position: relative;
   padding: 15px;
-  background-color: #FFF;
+  background-color: #584dfd;
   text-align: center;
   z-index: 20;
 }
@@ -909,7 +938,7 @@ textarea.input {
 .product .product-body .product-category {
   text-transform: uppercase;
   font-size: 12px;
-  color: #8D99AE;
+  color: white;
 }
 
 .product .product-body .product-name {
@@ -926,7 +955,7 @@ textarea.input {
 }
 
 .product .product-body .product-price {
-  color: #D10024;
+  color: #78f768;
   font-size: 18px;
 }
 
@@ -2187,4 +2216,66 @@ textarea.input {
     float: none;
     margin-top: 10px;
   }
+}
+
+
+/*----------------------------*\
+	product-category
+\*----------------------------*/
+
+.categories-row {
+    display: flex;
+    justify-content: space-between; /* separa las 4 imágenes uniformemente */
+    flex-wrap: wrap; /* para que bajen si la pantalla es pequeña */
+    margin: 20px;
+    margin-right: 20px;
+    margin-left: 20px;
+    gap: 1x; /* espacio entre las tarjetas */
+
+}
+
+.category-card {
+    width: 40%; /* 4 tarjetas en fila con espacio */
+    
+    text-align: center;
+}
+
+.category-card img {
+    width: 85%;
+    height: 366px;
+    object-fit: cover;
+    border-radius: 10px; /* opcional, bordes redondeados */
+}
+
+.category-name {
+    margin-top: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #333;
+    
+}
+
+/* mouse */
+.mouse-expo {
+  padding: 70px;
+  margin: 0;
+  display: flex;          /* pone imagen y texto en fila */
+  align-items: center;    /* centra verticalmente */
+  border: 10px solid #168500;
+}
+
+.mouse-precio {
+  color: #168500;
+  font-size: 30px;
+
+}
+
+.mouse-descripcion h2 {
+  color: #1b1a1a;
+  font-size: 20px;
+
+}
+
+.add-to-cart {
+  align-items: center;
 }

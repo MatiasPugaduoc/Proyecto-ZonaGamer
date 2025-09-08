@@ -117,3 +117,15 @@
 .slick-arrow.slick-hidden {
     display: none;
 }
+
+/* Para productos */
+.products-slick {
+    display: flex;           
+    flex-wrap: wrap;         
+    gap: 20px;               
+}
+
+.product {
+    flex: 1 1 calc(25% - 20px); /* cada producto ocupa ~25% del ancho, ajusta al gap */
+    box-sizing: border-box;  /* incluye padding y border dentro del ancho */
+}
