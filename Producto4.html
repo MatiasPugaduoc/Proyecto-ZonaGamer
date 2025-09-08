@@ -202,12 +202,23 @@
 
 
 
-              <div class="add-to-cart">
-			 <button class="add-to-cart-btn"><i class="fa fa-shopping-cart"></i> Añadir al carrito</button>
-			</div>        
+        <div class="add-to-cart">
+            <button id="silla" class="add-to-cart-btn">
+                <i class="fa fa-shopping-cart"></i> Añadir al carrito
+            </button>
+        </div>   
+               
                       
 
                 </div>
             </div>
+    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js">
+    </script>
 
-           
+    <script>
+    $(document).on('click', '.add-to-cart-btn', function() {
+        alert('¡Añadido al carrito!');
+    });
+    </script>
+
